@@ -37,7 +37,7 @@ Daftar laporan praktikum dan tugas pada folder [Dafa Ahmad Fahrisi- 3126640010](
 | 4 | [Web Service Container: Apache, Nginx, Reverse Proxy, dan TLS](./cheatsheets/laporan-praktikum-bab-04-devsecops.md) | 4 |
 | 5 | [Database Service di Docker: PostgreSQL](./cheatsheets/laporan-praktikum-bab-05-devsecops.md) | 5 |
 | 6 | [Centralized Logging dengan Fluent Bit dan PostgreSQL](./cheatsheets/laporan-praktikum-bab-06-devsecops.md) | 6 |
-| 6 (PMB) | Studi Kasus Bab 06 PMB(./cheatsheets/laporan-praktikum-bab-06PMB-devsecops.md) | 6 |
+| 6 | (PMB) | [Studi Kasus Bab 06 PMB](./cheatsheets/laporan-praktikum-bab-06PMB-devsecops.md) | 6 |
 | 7 | [Monitoring Resource dengan Prometheus, cAdvisor, Node Exporter, dan Grafana](./cheatsheets/laporan-praktikum-bab-07-devsecops.md) | 7 |
 | 8 | [Docker Security: Hardening, Secrets, Trivy, dan Private Registry](./cheatsheets/laporan-praktikum-bab-08-devsecops.md) | 9 |
 | UTS | [Proyek UTS Kelompok 4: Axon Sales Dashboard](./cheatsheets/UTSDEVOPSKEL4.md) | 8 |
